@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reflections — English Portfolio</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- READ PROGRESS -->
+  <div id="readProgress"></div>
+
+  <!-- PARTICLES -->
+  <canvas id="particles"></canvas>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="brand">
+      <div class="logo">HV</div>
+      <div class="titles">
+        <h1>Reflections</h1>
+        <p class="subtitle">Analysis • Interpretation • Learning</p>
+      </div>
+    </div>
+
+    <!-- NAV DESKTOP -->
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="method.html">Method</a>
+      <a href="theories.html">Theory</a>
+      <a href="contact.html">Contact</a>
+      <a href="extra.html" class="active">Extra</a>
+      <button id="themeToggle" class="icon-btn">🌗</button>
+    </nav>
+
+    <!-- MENU BUTTON (MOBILE) -->
+    <button id="menuBtn">☰</button>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside class="sidebar">
+    <button class="closeBtn">✕</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="method.html">Method</a>
+      <a href="theories.html">Theory</a>
+      <a href="extra.html">Extra</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+
+  <!-- FAB -->
+  <div id="fab">
+    <div id="fab-main">+</div>
+    <div class="fab-item" onclick="location.href='index.html'">🏠</div>
+    <div class="fab-item" id="fab-theme">🌗</div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="card parallax reveal" style="background-image:url('assets/reading-banner.svg');">
+      <h1 class="big-title">Reflections about Readings</h1>
+      <p>(Learning Component)</p>
+    </section>
+
+    <!-- SECTION 1 -->
+    <section class="card reveal">
+      <h2>How People Learn Languages</h2>
+
+      <div class="grid">
+        <img src="assets/Acquisition and learning.png" class="img reveal" loading="lazy">
+        <img src="assets/Which way is best.png" class="img reveal" loading="lazy">
+        <img src="assets/Acquisition vs learning.png" class="img reveal" loading="lazy">
+      </div>
+
+      <p>
+        Reflection: What I can reflect about both readings is that every person has a
+        different need for their learning and everyone learns in different ways. As teachers,
+        we have to adapt to all these diversities of learners every time we prepare our
+        classes. There is not only one way to teach a language; we have many strategies we can
+        use to support students through a complex process such as learning a new language.
+        These methods help us understand their learning processes and what works best for them.
+      </p>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="card reveal">
+      <h2>Learning Methods</h2>
+
+      <div class="grid">
+        <img src="assets/Four Methods.png" class="img reveal" loading="lazy">
+        <img src="assets/Four Methods (2).png" class="img reveal" loading="lazy">
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 — Hannah Sofía Velasquez Arteaga</p>
+  </footer>
+
+  <button id="toTop">↑</button>
+
+  <!-- LIBS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

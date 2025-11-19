@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Me — English Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- READ PROGRESS -->
+  <div id="readProgress" aria-hidden="true"></div>
+
+  <!-- PARTICLES -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- HEADER -->
+  <header class="header" role="banner">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">HV</div>
+      <div class="titles">
+        <h1>About Me</h1>
+        <p class="subtitle">Get to know the student behind the portfolio</p>
+      </div>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="method.html">Method</a>
+      <a href="theories.html">Theory</a>
+      <a href="contact.html">Contact</a>
+      <a href="extra.html" class="active">Extra</a>
+      <button id="themeToggle" class="icon-btn">🌗</button>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside class="sidebar" role="dialog" aria-label="Mobile menu">
+    <button class="closeBtn" aria-label="Close menu">✕</button>
+    <nav class="nav" role="navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About Me</a>
+      <a href="theories.html">Theory</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="contact.html">Contact</a>
+      <button id="themeToggleMobile" class="icon-btn" aria-label="Toggle theme mobile">🌗</button>
+    </nav>
+  </aside>
+
+  <!-- FAB -->
+  <div id="fab" aria-hidden="false">
+    <div id="fab-main" role="button" aria-label="Open actions">+</div>
+    <div class="fab-item" title="Inicio" onclick="location.href='index.html'" role="button" aria-label="Go home">🏠</div>
+    <div class="fab-item" title="Tema" id="fab-theme" role="button" aria-label="Toggle theme FAB">🌗</div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightboxOverlay" style="display:none;" aria-hidden="true"></div>
+
+  <!-- MAIN CONTENT -->
+  <main class="container" role="main">
+
+    <!-- PARALLAX HERO -->
+    <section class="card parallax reveal" style="background-image:url('assets/about-banner.svg');" aria-label="About hero">
+      <h1 class="big-title">About Me</h1>
+      <p>Who I am, what I’ve learned, and how English has shaped my learning journey.</p>
+    </section>
+
+    <!-- ABOUT CONTENT -->
+    <section class="card reveal" aria-label="About content">
+      <div class="grid" style="align-items:center;">
+        <div>
+          <h2>Hi — I'm Hannah Sofía</h2>
+        
+        </div>
+
+        <div>
+          <img src="assets/About.png" class="img reveal" loading="lazy" alt="About me image">
+        </div>
+      </div>
+    </section>
+
+    <section class="card reveal" aria-label="More about">
+      <h2>Skills & Interests</h2>
+      <div class="grid">
+        <div class="card inner">
+          <h3>Teaching Practice</h3>
+          <p>Classroom activities, formative assessment, scaffolding and differentiation.</p>
+        </div>
+
+        <div class="card inner">
+          <h3>Reading & Analysis</h3>
+          <p>Text interpretation, lesson materials, and reading-based projects.</p>
+        </div>
+
+        <div class="card inner">
+          <h3>Reflection</h3>
+          <p>Continuous improvement through reflective writing and peer feedback.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <p>© 2025 — Hannah Sofía Velasquez Arteaga</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="toTop" aria-label="Go up">↑</button>
+
+  <!-- PDF Generator Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- MAIN JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Method — Language Learning & Acquisition</title>
+
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- PROGRESS BAR -->
+  <div id="readProgress"></div>
+
+  <!-- PARTICLES -->
+  <canvas id="particles"></canvas>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="brand">
+      <div class="logo">HV</div>
+      <div class="titles">
+        <h1>Method</h1>
+        <p class="subtitle">Language Learning • Language Acquisition • Concepts</p>
+      </div>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="method.html">Method</a>
+      <a href="theories.html">Theory</a>
+      <a href="contact.html">Contact</a>
+      <a href="extra.html" class="active">Extra</a>
+      <button id="themeToggle" class="icon-btn">🌗</button>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button id="menuBtn">☰</button>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside class="sidebar">
+    <button class="closeBtn">✕</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="theories.html">Theory</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="method.html" class="active">Method</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </aside>
+
+  <!-- FAB -->
+  <div id="fab">
+    <div id="fab-main">+</div>
+    <div class="fab-item" onclick="location.href='index.html'">🏠</div>
+    <div class="fab-item" id="fab-theme">🌗</div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- PARALLAX HERO -->
+    <section class="card parallax reveal" style="background-image:url('assets/theory-banner.svg');">
+      <h1 class="big-title">Method</h1>
+    </section>
+
+    <!-- SECTION 1 -->
+    <section class="card reveal">
+      <div class="grid">
+        <img src="assets/Definition.png" class="img reveal">
+        <img src="assets/Origins.png" class="img reveal">
+        <img src="assets/How it is created.png" class="img reveal">
+        <img src="assets/Lesson structure.png" class="img reveal">
+        <img src="assets/Definition and essence.png" class="img reveal">
+        <img src="assets/Features.png" class="img reveal">
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="card reveal">
+      <h2>Characteristics</h2>
+      <div class="grid">
+        <img src="assets/Characteristics.png" class="img reveal">
+        <img src="assets/Characteristics (2).png" class="img reveal">
+      </div>
+
+      <h3>Reflection</h3>
+      <p>
+        About this expo and reading I learned that projects can be an useful tool for us as teachers in class and a good way of easy info compilation about a topic for our students, this method that create a structured system in three phases that help us giving our students moments to do different tasks, making a bigger point of view about every contain that the topic can offer to them. Even this method is an easy way of evaluation. I think is something we should apply in our classes
+      </p>
+    </section>
+
+    <!-- SECTION 3: INFOGRAPHY -->
+    <section class="card reveal">
+      <h1>Infography</h1>
+      <h2>Tips to Deal With Changes in Life</h2>
+
+      <div class="grid" style="margin-top:20px;">
+        <img src="assets/Infografia.png" class="img reveal">
+        <img src="assets/Infografia (2).png" class="img reveal">
+        <img src="assets/Infografia (3).png" class="img reveal">
+        <img src="assets/Infografia (4).png" class="img reveal">
+      </div>
+
+      <h3>Reflection</h3>
+      <p>
+       This activity was kinda funny and nostalgic tho, I recorded this next to my mom and I realized how much time has changed, even, I didn't remembered so well how to use the would and the used to, I have learned those topics lots of years ago, it's good to refresh mind using them by speaking, I really liked to do this video.
+      </p>
+    </section>
+
+    <!-- SECTION 4: VIDEO -->
+    <section class="card reveal" id="video-section">
+      <h2>HABITS I USED TO DO AS A CHILD</h2>
+
+      <div class="video-wrapper">
+        <iframe
+          src="https://docs.google.com/videos/d/1ppOtnIlcpuCdGq9dkld8kSEWh3Wn6-qcIpnqn99kBBc/edit?usp=sharing"
+          allow="autoplay"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <h3>Reflection</h3>
+      <p>
+        This activity was kinda funny and nostalgic tho, I recorded this next to my mom and I realized how much time has changed, even, I didn't remembered so well how to use the would and the used to, I have learned those topics lots of years ago, it's good to refresh mind using them by speaking, I really liked to do this video.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 — Hannah Sofía Velasquez Arteaga</p>
+  </footer>
+
+  <button id="toTop">↑</button>
+
+  <!-- PDF Generator Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

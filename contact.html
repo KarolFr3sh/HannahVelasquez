@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — English Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- PROGRESS BAR -->
+  <div id="readProgress" aria-hidden="true"></div>
+
+  <!-- PARTICLES -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- HEADER -->
+  <header class="header" role="banner">
+    <div class="brand">
+      <div class="logo">HV</div>
+      <div class="titles">
+        <h1>Contact</h1>
+        <p class="subtitle">Let's connect</p>
+      </div>
+    </div>
+
+    <!-- Desktop navigation -->
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="method.html">Method</a>
+      <a href="theories.html">Theory</a>
+      <a href="contact.html">Contact</a>
+      <a href="extra.html" class="active">Extra</a>
+      <button id="themeToggle" class="icon-btn">🌗</button>
+    </nav>
+
+    <button id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <!-- SIDEBAR MOBILE -->
+  <aside class="sidebar" role="dialog" aria-label="Mobile menu">
+    <button class="closeBtn" aria-label="Close menu">✕</button>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="theory.html">Theory</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="method.html">Method</a>
+      <a href="contact.html" class="active">Contact</a>
+      <button id="themeToggleMobile" class="icon-btn" aria-label="Toggle theme mobile">🌗</button>
+    </nav>
+  </aside>
+
+  <!-- FAB -->
+  <div id="fab">
+    <div id="fab-main" aria-label="Open quick actions">+</div>
+    <div class="fab-item" onclick="location.href='index.html'" title="Home">🏠</div>
+    <div class="fab-item" id="fab-theme" title="Toggle theme FAB">🌗</div>
+  </div>
+
+  <!-- LIGHTBOX (por si usas imágenes) -->
+  <div id="lightboxOverlay" style="display:none;"></div>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="card parallax reveal" style="background-image:url('assets/contact-banner.svg');">
+      <h1 class="big-title">Contact</h1>
+      <p>Feel free to send a message.</p>
+    </section>
+
+    <!-- INTRO -->
+    <section class="card reveal">
+      <h2>Get in touch</h2>
+      <p>
+        If you want more information about this portfolio, request a PDF version, 
+        or ask any questions, feel free to send a message.  
+        I appreciate your interest and will respond as soon as possible.
+      </p>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="card reveal">
+      <h2>Send a Message</h2>
+
+      <!-- REEMPLAZA el correo por el tuyo -->
+      <form class="contact-form" action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
+
+        <!-- FormSubmit settings -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Your name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="your@email.com" required>
+
+        <label>Message</label>
+        <textarea name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </section>
+
+    <!-- SOCIAL -->
+    <section class="card reveal">
+      <h2>Social</h2>
+      <p>You may also reach me through the following platforms:</p>
+
+      <div class="social-icons" style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="#" class="btn ghost">📧 Email</a>
+        <a href="#" class="btn ghost">📚 School</a>
+        <a href="#" class="btn ghost">🌐 Website</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 — Hannah Sofía Velasquez Arteaga</p>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="toTop">↑</button>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- MAIN JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
